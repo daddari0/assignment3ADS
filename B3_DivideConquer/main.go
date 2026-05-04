@@ -29,7 +29,6 @@ func findMinMax(arr []int, low, high int) (int, int) {
 }
 
 func main() {
-	fmt.Println("========== B3: Divide & Conquer (Min/Max) ==========")
 	fmt.Println("Scenario: Finding both the Maximum and Minimum elements in a dataset simultaneously.")
 	fmt.Println()
 
@@ -43,7 +42,7 @@ func main() {
 	fmt.Printf("Range (Max - Min): %d - %d = %d\n", max, min, max-min)
 	fmt.Println()
 
-	fmt.Println("--- Naive approach ---")
+	fmt.Println("Naive approach")
 	naiveMin, naiveMax := arr[0], arr[0]
 	comps := 0
 	for _, v := range arr[1:] {

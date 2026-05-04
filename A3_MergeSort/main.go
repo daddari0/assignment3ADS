@@ -31,17 +31,16 @@ func merge(left, right []int) []int {
 }
 
 func main() {
-	fmt.Println("========== A3: Merge Sort ===========")
 	fmt.Println("Scenario: Merging huge logs from two different servers into one chronological file.")
 	fmt.Println()
 
 	arr := []int{98, 83, 50, 62, 47, 89, 59, 26, 94, 35}
 	fmt.Println("Original array:", arr)
 
-	leftHalf := []int{47, 50, 62, 83, 98} 
+	leftHalf := []int{47, 50, 62, 83, 98}
 	rightHalf := []int{26, 35, 59, 89, 94}
 	fmt.Println()
-	fmt.Println("--- Final Merge Step ---")
+	fmt.Println("Final Merge Step:")
 	fmt.Println("Left sorted half: ", leftHalf)
 	fmt.Println("Right sorted half:", rightHalf)
 	merged := merge(leftHalf, rightHalf)

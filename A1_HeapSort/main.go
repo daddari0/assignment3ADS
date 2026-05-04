@@ -44,7 +44,6 @@ func heapSort(arr []int) {
 }
 
 func main() {
-	fmt.Println("========== A1: Heap Sort ==========")
 	fmt.Println("Scenario: Managing a CPU task scheduler where tasks have different priority levels.")
 	fmt.Println()
 

@@ -26,7 +26,6 @@ func quickSort(arr []int, low, high int) {
 }
 
 func main() {
-	fmt.Println("========== A2: Quick Sort ==========")
 	fmt.Println("Scenario: A high-frequency trading platform needs to sort stock prices in microseconds.")
 	fmt.Println()
 
@@ -35,7 +34,6 @@ func main() {
 	fmt.Println("Pivot chosen: arr[0] =", arr[0])
 	fmt.Println()
 
-	fmt.Println("--- Lomuto Partition (first element as pivot) ---")
 	arrCopy := make([]int, len(arr))
 	copy(arrCopy, arr)
 	pivotIdx := lomutoPartition(arrCopy, 0, len(arrCopy)-1)

@@ -29,7 +29,6 @@ func binarySearch(arr []int, target int) int {
 }
 
 func main() {
-	fmt.Println("========== B1: Binary Search ==========")
 	fmt.Println("Scenario: Locating a user ID in a sorted database of 1 million registered users.")
 	fmt.Println()
 

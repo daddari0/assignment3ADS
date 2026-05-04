@@ -21,7 +21,6 @@ func linearSearch(arr []int, target int) int {
 }
 
 func main() {
-	fmt.Println("========== B2: Linear Search ==========")
 	fmt.Println("Scenario: Finding a specific file in an unsorted directory of 1,000 items.")
 	fmt.Println()
 
