@@ -25,7 +25,7 @@ func main() {
 	fmt.Println()
 
 	arr := []int{98, 83, 50, 62, 47, 89, 59, 26, 94, 35}
-	target := 83
+	target := 35
 	fmt.Printf("Dataset: %v\n", arr)
 	fmt.Printf("Target (T1): %d\n\n", target)
 

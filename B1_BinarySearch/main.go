@@ -13,18 +13,18 @@ func binarySearch(arr []int, target int) int {
 		fmt.Printf("Step %d: Low=%d, High=%d, Mid=%d, arr[Mid]=%d\n", step, low, high, mid, arr[mid])
 
 		if arr[mid] == target {
-			fmt.Printf("  -> arr[%d] == %d, FOUND!\n", mid, target)
+			fmt.Printf("arr[%d] == %d, FOUND!\n", mid, target)
 			return mid
 		} else if arr[mid] < target {
-			fmt.Printf("  -> arr[%d]=%d < %d, search RIGHT half\n", mid, arr[mid], target)
+			fmt.Printf("arr[%d]=%d < %d, search RIGHT half\n", mid, arr[mid], target)
 			low = mid + 1
 		} else {
-			fmt.Printf("  -> arr[%d]=%d > %d, search LEFT half\n", mid, arr[mid], target)
+			fmt.Printf("arr[%d]=%d > %d, search LEFT half\n", mid, arr[mid], target)
 			high = mid - 1
 		}
 		step++
 	}
-	fmt.Println("  -> NOT FOUND")
+	fmt.Println("NOT FOUND")
 	return -1
 }
 
